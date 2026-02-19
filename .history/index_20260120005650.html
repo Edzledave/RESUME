@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edzledave Dumalaba - Resume</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: Arial, Helvetica, sans-serif; /* Standard professional font */
+            line-height: 1.5;
+            color: #333;
+            background-color: #f4f4f4;
+            padding: 40px 0;
+        }
+
+        .resume-page {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 50px 60px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* Header Section */
+        header {
+            text-align: center;
+            border-bottom: 2px solid #333;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: 24pt;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        .contact-info {
+            font-size: 10pt;
+            color: #555;
+        }
+
+        .contact-info span {
+            margin: 0 5px;
+        }
+
+        /* Section Styling */
+        section {
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 14pt;
+            text-transform: uppercase;
+            border-bottom: 1px solid #ccc;
+            margin-bottom: 10px;
+            color: #000;
+        }
+
+        .summary {
+            font-size: 10.5pt;
+            text-align: justify;
+        }
+
+        /* List Styling */
+        .experience-item {
+            margin-bottom: 15px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            font-size: 11pt;
+        }
+
+        .item-sub {
+            font-style: italic;
+            color: #555;
+            font-size: 10pt;
+            margin-bottom: 5px;
+        }
+
+        ul {
+            margin-left: 20px;
+            font-size: 10pt;
+        }
+
+        li {
+            margin-bottom: 3px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            font-size: 10pt;
+        }
+
+        .skills-grid div b {
+            display: inline-block;
+            width: 120px;
+        }
+
+        /* Print optimization */
+        @media print {
+            body { background: none; padding: 0; }
+            .resume-page { box-shadow: none; max-width: 100%; padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume-page">
+    <header>
+        <h1>Edzledave R. Dumalaba</h1>
+        <div class="contact-info">
+            Cagayan de Oro City, PH | +63 955 002 8626 | dumalaba.edzledave@gmail.com
+            <br>
+            linkedin.com/in/edzledave | github.com/edzledave | dumalabaedzle.me
+        </div>
+    </header>
+
+    <section>
+        <h2>Professional Summary</h2>
+        <p class="summary">
+            A motivated third-year Information Technology student at the University of Science and Technology of Southern Philippines (USTP) with basic knowledge in programming, web development, and database management. Experienced in hardware troubleshooting and academic system development. A responsible and hardworking student with a strong willingness to learn new technologies and contribute effectively to team goals.
+        </p>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <div class="experience-item">
+            <div class="item-header">
+                <span>Bachelor of Science in Information Technology</span>
+                <span>2021 – Present</span>
+            </div>
+            <div class="item-sub">University of Science and Technology of Southern Philippines (USTP)</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Work Experience</h2>
+        <div class="experience-item">
+            <div class="item-header">
+                <span>IT Technical Support Intern</span>
+                <span>2024 – Present</span>
+            </div>
+            <div class="item-sub">USTP Campus Laboratory</div>
+            <ul>
+                <li>Perform hardware troubleshooting and routine maintenance for laboratory computers.</li>
+                <li>Execute OS installations, system configurations, and basic network support.</li>
+                <li>Provide real-time technical assistance to students and faculty during laboratory sessions.</li>
+                <li>Collaborate with the IT department to ensure laboratory equipment uptime.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Technical Projects</h2>
+        <div class="experience-item">
+            <div class="item-header">
+                <span>Healthcare Monitoring System (Capstone)</span>
+                <span>2025</span>
+            </div>
+            <div class="item-sub">Awarded: Best Capstone Project of the Year</div>
+            <ul>
+                <li>Developed a healthcare system for temperature data recording using Flutter and PHP.</li>
+                <li>Implemented REST APIs to manage data flow between the mobile app and MySQL database.</li>
+                <li>Managed project milestones within a team-based academic environment.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="item-header">
+                <span>COVID-19 Tracker (Android)</span>
+                <span>Personal Project</span>
+            </div>
+            <ul>
+                <li>Developed a mobile application to visualize real-time pandemic data via public APIs.</li>
+                <li>Gained hands-on experience in Android Studio and JSON data parsing.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div><b>Programming:</b> PHP, Java (Basic), Python (Basic)</div>
+            <div><b>Mobile/Web:</b> Flutter, Dart, HTML/CSS, JS</div>
+            <div><b>Databases:</b> MySQL, SQLite</div>
+            <div><b>Other:</b> Troubleshooting, Basic Networking</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Certifications</h2>
+        <ul>
+            <li>Cloud Computing Architecture – AWS Academy</li>
+            <li>Proficiency in Java – StackTrek Enterprises</li>
+            <li>Project Management Certification – Udemy</li>
+        </ul>
+    </section>
+</div>
+
+</body>
+</html>

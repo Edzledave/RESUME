@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edzledave Dumalaba | Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #002d5a; /* USTP Navy */
+            --accent: #ff6600;  /* USTP Orange */
+            --text: #333;
+            --light-bg: #f4f7f9;
+            --sidebar-text: #cbd5e0;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #e9ecef;
+            padding: 40px 20px;
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .resume-card {
+            max-width: 950px;
+            margin: 0 auto;
+            background: #fff;
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* --- SIDEBAR --- */
+        .sidebar {
+            background: var(--primary);
+            color: #fff;
+            padding: 40px 30px;
+        }
+
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            background: #2d3748;
+            border-radius: 50%;
+            margin: 0 auto 25px auto;
+            display: block;
+            object-fit: cover;
+            border: 3px solid var(--accent);
+        }
+
+        .sidebar h2 {
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 5px;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            color: var(--accent);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--sidebar-text);
+            text-decoration: none;
+            font-size: 0.85rem;
+            margin-bottom: 12px;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+            font-size: 0.85rem;
+        }
+
+        .skill-list li {
+            margin-bottom: 8px;
+            color: var(--sidebar-text);
+            padding-left: 15px;
+            position: relative;
+        }
+
+        .skill-list li::before {
+            content: "•";
+            color: var(--accent);
+            position: absolute;
+            left: 0;
+        }
+
+        /* --- MAIN CONTENT --- */
+        .main-content {
+            padding: 50px;
+            background: #fff;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: var(--primary);
+            font-weight: 800;
+            line-height: 1.1;
+        }
+
+        .header .subtitle {
+            color: var(--accent);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 8px;
+            font-size: 1rem;
+        }
+
+        .summary {
+            margin: 30px 0;
+            font-size: 0.95rem;
+            color: #555;
+            line-height: 1.7;
+            border-left: 3px solid #edf2f7;
+            padding-left: 20px;
+        }
+
+        section h2 {
+            font-size: 1.2rem;
+            color: var(--primary);
+            margin-top: 40px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        section h2::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: #eee;
+        }
+
+        .experience-item {
+            margin-bottom: 30px;
+        }
+
+        .item-title-row {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 700;
+            color: #333;
+            font-size: 1.05rem;
+        }
+
+        .item-sub {
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        .details-list {
+            padding-left: 18px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .details-list li {
+            margin-bottom: 5px;
+        }
+
+        .tag-container {
+            margin-top: 12px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #fff0e6;
+            color: var(--accent);
+            padding: 3px 10px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin-right: 6px;
+        }
+
+        @media (max-width: 768px) {
+            .resume-card { grid-template-columns: 1fr; }
+            .sidebar { text-align: center; }
+            .contact-item { justify-content: center; }
+            .skill-list li { padding-left: 0; }
+            .skill-list li::before { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume-card">
+    <aside class="sidebar">
+        <img src="https://scontent.fdvo1-2.fna.fbcdn.net/v/t39.30808-6/391543961_122097508856066241_8477178963417768443_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEi-ti1uFqStwZTUCSkLXumBeGcRjTTWj8F4ZxGNNNaP_sFizsvJnUGGXN9l9TjPTYcmMbP6hEnKu8Tmh8Gn9UM&_nc_ohc=BRcw5rC6rL0Q7kNvwEzP6Gg&_nc_oc=Admcoj5fZwFpCy0gBTLQP9Np-bfPTwKTNsi1HQbE0xBNGunIc0vxHkt63Z11gGnKU7o&_nc_zt=23&_nc_ht=scontent.fdvo1-2.fna&_nc_gid=L53GB50auejZa-dHRHt-4g&oh=00_Afrs7ZjMRMRGsM_vNXG_MYx5A5dDVTLr5ILKJ116IVBRPA&oe=69741BAA" alt="Edzledave Dumalaba" class="profile-img">
+        
+        <h2>Contact</h2>
+        <div class="contact-item">📞 +63 9550028626</div>
+        <div class="contact-item">📧 dumalaba.edzledave@gmail.com</div>
+        <div class="contact-item">🔗 linkedin.com/in/edzledave</div>
+        <div class="contact-item">💻 github.com/edzledave</div>
+        <div class="contact-item">🌐 dumalabaedzle.me</div>
+
+        <h2>Programming Skills</h2>
+        <ul class="skill-list">
+            <li>Java (Basic)</li>
+            <li>Python (Basic)</li>
+            <li>PHP</li>
+            <li>MySQL / SQLite</li>
+            <li>HTML, CSS, JavaScript (Basic)</li>
+        </ul>
+
+        <h2>Core Skills</h2>
+        <ul class="skill-list">
+            <li>Problem Solving</li>
+            <li>Basic Troubleshooting</li>
+            <li>Team Collaboration</li>
+            <li>Time Management</li>
+            <li>Willingness to Learn</li>
+            <li>Basic Networking Concepts</li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <header class="header">
+            <h1>EDZLEDAVE R. DUMALABA</h1>
+            <div class="subtitle">Information Technology Student</div>
+        </header>
+
+        <section class="summary">
+            A motivated third-year Information Technology student at the University of Science and Technology of Southern Philippines (USTP) with basic knowledge in programming, web development, and database management. Has experience working on academic projects such as simple websites and system applications. Interested in learning new technologies, improving technical skills, and gaining hands-on experience in the IT field. A responsible and hardworking student who can work well both independently and as part of a team.
+        </section>
+
+        <section>
+            <h2>Work Experience</h2>
+            <div class="experience-item">
+                <div class="item-title-row">
+                    <span>IT Technical Support Intern</span>
+                    <span>2024 - Present</span>
+                </div>
+                <div class="item-sub">USTP Campus Laboratory</div>
+                <ul class="details-list">
+                    <li>Assisted in basic hardware troubleshooting and maintenance of laboratory computers.</li>
+                    <li>Helped with OS installation, system setup, and minor network support tasks.</li>
+                    <li>Provided technical assistance to students and faculty during lab activities.</li>
+                    <li>Gained hands-on experience in IT support and troubleshooting.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Key Projects</h2>
+            <div class="experience-item">
+                <div class="item-title-row">
+                    <span>Healthcare Heat and Temperature Monitoring System</span>
+                    <span>Capstone | 2025</span>
+                </div>
+                <div class="item-sub">Winner: Best Capstone Project of the Year</div>
+                <ul class="details-list">
+                    <li>Developed a basic healthcare monitoring system as part of an academic requirement.</li>
+                    <li>Implemented simple features for temperature data recording and display.</li>
+                    <li>Worked with a team to design and test system functionality.</li>
+                </ul>
+                <div class="tag-container">
+                    <span class="tag">Flutter</span> <span class="tag">PHP</span> <span class="tag">MySQL</span> <span class="tag">REST API</span>
+                </div>
+            </div>
+
+            <div class="experience-item" style="margin-top: 20px;">
+                <div class="item-title-row">
+                    <span>COVID-19 Tracker (Android)</span>
+                    <span>Personal Project</span>
+                </div>
+                <ul class="details-list">
+                    <li>Created a simple Android application for tracking COVID-19 data.</li>
+                    <li>Displayed real-time data using public APIs.</li>
+                    <li>Improved understanding of Android development and API integration.</li>
+                </ul>
+                <div class="tag-container">
+                    <span class="tag">Java</span> <span class="tag">Android Studio</span> <span class="tag">API Integration</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div class="experience-item">
+                <div class="item-title-row">
+                    <span>Bachelor of Science in Information Technology</span>
+                    <span>2021 - Present</span>
+                </div>
+                <div class="item-sub">University of Science and Technology of Southern Philippines (USTP)</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Certifications</h2>
+            <ul class="details-list" style="list-style: none;">
+                <li>🏆 Cloud Computing Architecture | AWS Academy</li>
+                <li>🏆 Proficiency in Java | StackTrek Enterprises</li>
+                <li>🏆 Project Management | Udemy</li>
+            </ul>
+        </section>
+    </main>
+</div>
+
+</body>
+</html>

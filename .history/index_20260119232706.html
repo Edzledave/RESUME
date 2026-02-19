@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Resume</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f0f2f5;
+        }
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        /* Header & Profile Picture Styles */
+        header {
+            display: flex;
+            align-items: center;
+            border-bottom: 3px solid #ff6600; /* USTP Orange */
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #ff6600;
+            object-fit: cover;
+            margin-right: 25px;
+            background-color: #ddd; /* Placeholder color if image is blank */
+        }
+        .header-text h1 {
+            margin: 0;
+            color: #003366; /* Deep Blue */
+            font-size: 2.2em;
+            text-transform: uppercase;
+        }
+        .contact-info {
+            font-size: 0.95em;
+            color: #555;
+            margin-top: 5px;
+        }
+
+        /* Section Styles */
+        h2 {
+            color: #003366;
+            border-left: 6px solid #ff6600;
+            padding-left: 12px;
+            margin-top: 30px;
+            font-size: 1.3em;
+            text-transform: uppercase;
+        }
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            list-style: none;
+            padding: 0;
+        }
+        .skills-container li {
+            background: #003366;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 0.85em;
+        }
+        .experience-item { margin-bottom: 20px; }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            color: #333;
+        }
+        .company { color: #ff6600; font-style: italic; margin-bottom: 5px; }
+
+        @media print {
+            body { background: none; padding: 0; }
+            .container { box-shadow: none; border: none; width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="your-photo.jpg" alt="Profile Picture" class="profile-pic">
+        
+        <div class="header-text">
+            <h1>EDZLEDAVE R. DUMALABA</h1>
+            <div class="contact-info">
+                📍 Cagayan de Oro City | 📞 +63 9550028626<br>
+                📧 dumalaba.edzledave@gmail.com | 🔗 www.linkedin.com/in/edzledave-dumalaba
+            </div>
+        </div>
+    </header>
+
+    <section>
+        <h2>Professional Summary</h2>
+        <p>
+            Enthusiastic IT student at USTP with a strong foundation in Cisco networking and cyber security. 
+            Proven ability to configure complex VLAN environments and implement Layer 2 security protocols. 
+            Committed to continuous learning and technical excellence.
+        </p>
+    </section>
+
+    <section>
+        <h2>Technical Expertise</h2>
+        <ul class="skills-container">
+            <li>Inter-VLAN Routing</li>
+            <li>802.1Q Trunking</li>
+            <li>DHCP Snooping</li>
+            <li>Dynamic ARP Inspection</li>
+            <li>BPDU Guard & PortFast</li>
+            <li>Rapid PVST+</li>
+            <li>Subnetting (VLSM)</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Experience</h2>
+        <div class="experience-item">
+            <div class="item-header">
+                <span>Network Configuration Lead (Academic Project)</span>
+                <span>2025</span>
+            </div>
+            <div class="company">USTP Enterprise Networking Project</div>
+            <ul>
+                <li>Designed a multi-VLAN campus network architecture for "HQ-Main-Switch".</li>
+                <li>Secured trunks using Native VLAN 999 and nonegotiate commands.</li>
+                <li>Applied sticky MAC address security to 24 access ports to prevent unauthorized access.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <div class="experience-item">
+            <div class="item-header">
+                <span>BS in Information Technology</span>
+                <span>Expected 2026</span>
+            </div>
+            <div class="company">University of Science and Technology of Southern Philippines</div>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional IT Resume</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f7f6;
+        }
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        /* Header with Image */
+        header {
+            display: flex;
+            align-items: center;
+            border-bottom: 3px solid #ff6600;
+            padding-bottom: 25px;
+            margin-bottom: 30px;
+        }
+        .profile-pic {
+            width: 130px;
+            height: 130px;
+            border-radius: 15px; /* Modern slightly rounded corners */
+            border: 2px solid #003366;
+            object-fit: cover;
+            margin-right: 30px;
+            background-color: #e0e0e0; /* Gray box if no image found */
+        }
+        .header-text h1 {
+            margin: 0;
+            color: #003366;
+            font-size: 2.5em;
+            letter-spacing: 1px;
+        }
+        .contact-info {
+            font-size: 1em;
+            color: #555;
+            margin-top: 5px;
+        }
+
+        /* Skills Layout */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        h2 {
+            color: #003366;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+            margin-top: 25px;
+            text-transform: uppercase;
+            font-size: 1.2em;
+        }
+        h3 {
+            font-size: 1em;
+            color: #ff6600;
+            margin-bottom: 10px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .skill-tag-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            list-style: none;
+            padding: 0;
+        }
+        .skill-tag-container li {
+            background: #f0f0f0;
+            border: 1px solid #ccc;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.85em;
+            font-weight: 500;
+        }
+
+        /* Experience Section */
+        .exp-item { margin-bottom: 25px; }
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+        }
+        .company-name { color: #ff6600; font-style: italic; }
+
+        @media print {
+            body { background: none; padding: 0; }
+            .container { box-shadow: none; border: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="your-photo.jpg" alt="[Insert Photo]" class="profile-pic">
+        
+        <div class="header-text">
+            <h1>YOUR NAME</h1>
+            <div class="contact-info">
+                📍 Cagayan de Oro City | 📞 +63 900 000 0000<br>
+                📧 email@example.com | 🔗 linkedin.com/in/yourname
+            </div>
+        </div>
+    </header>
+
+    <section>
+        <h2>Professional Summary</h2>
+        <p>
+            Adaptable IT professional and USTP student with a diverse background in technical support, 
+            network infrastructure, and logistics. Skilled in troubleshooting hardware/software issues 
+            while maintaining high standards for security and operational efficiency.
+        </p>
+    </section>
+
+    <section>
+        <h2>Technical Expertise</h2>
+        <div class="skills-grid">
+            <div>
+                <h3>IT & Support Skills</h3>
+                <ul class="skill-tag-container">
+                    <li>PC Assembly & Repair</li>
+                    <li>OS Installation (Win/Linux)</li>
+                    <li>Software Troubleshooting</li>
+                    <li>Active Directory Basics</li>
+                    <li>Technical Documentation</li>
+                    <li>Customer Support (Help Desk)</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Networking (Cisco)</h3>
+                <ul class="skill-tag-container">
+                    <li>IPv4/IPv6 Subnetting</li>
+                    <li>Inter-VLAN Routing</li>
+                    <li>DHCP Snooping & DAI</li>
+                    <li>Switchport Security</li>
+                    <li>Trunking (802.1Q)</li>
+                    <li>Packet Tracer Lab Design</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Work & Practical Experience</h2>
+        
+        <div class="exp-item">
+            <div class="exp-header">
+                <span>IT Technical Support Intern</span>
+                <span>2024 - Present</span>
+            </div>
+            <div class="company-name">USTP Campus Lab</div>
+            <ul>
+                <li>Provided front-line hardware support for lab computers, including RAM upgrades and OS re-imaging.</li>
+                <li>Assisted in the configuration of "HQ-Main-Switch" using security hardening best practices.</li>
+                <li>Resolved connectivity issues for faculty and students within the department.</li>
+            </ul>
+        </div>
+
+        <div class="exp-item">
+            <div class="exp-header">
+                <span>Logistics & Delivery Representative</span>
+                <span>2022 - 2023</span>
+            </div>
+            <div class="company-name">Self-Employed / Independent Contractor</div>
+            <ul>
+                <li>Managed time-sensitive deliveries across various city locations with 98% on-time completion.</li>
+                <li>Utilized mobile applications for route optimization and real-time customer communication.</li>
+                <li>Handled cash transactions and digital payments securely while maintaining accurate daily logs.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <div class="exp-item">
+            <div class="exp-header">
+                <span>BS in Information Technology</span>
+                <span>Expected 2026</span>
+            </div>
+            <div class="company-name">University of Science and Technology of Southern Philippines (USTP)</div>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
